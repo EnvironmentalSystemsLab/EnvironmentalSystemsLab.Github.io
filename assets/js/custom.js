@@ -225,36 +225,31 @@
 		 * Portfolio
 		/* ---------------------------------------------- */
 
-		var worksgrid_mode;
-		if (worksgrid.hasClass('works-grid-masonry')) {
-			worksgrid_mode = 'masonry';
-		} else {
-			worksgrid_mode = 'fitRows';
-		}
-
-		worksgrid.imagesLoaded(function() {
-			worksgrid.isotope({
-				layoutMode: worksgrid_mode,
-				itemSelector: '.work-item',
-			});
-		});
-
-		$('#filters a').click(function() {
-			$('#filters .current').removeClass('current');
-			$(this).addClass('current');
-			var selector = $(this).attr('data-filter');
-
-			worksgrid.isotope({
-				filter: selector,
-				animationOptions: {
-					duration: 750,
-					easing: 'linear',
-					queue: false
+		var projectFilters = $('#filters a');
+		if (worksgrid.length && projectFilters.length) {
+			var applyProjectFilter = function() {
+				var selected = projectFilters.filter(function() {
+					return this.hash === window.location.hash;
+				}).first();
+				if (!selected.length) {
+					selected = projectFilters.filter('[data-filter="*"]');
 				}
-			});
 
-			return false;
-		});
+				projectFilters.removeClass('current').removeAttr('aria-current');
+				selected.addClass('current').attr('aria-current', 'true');
+				worksgrid.isotope({
+					layoutMode: 'fitRows',
+					itemSelector: '.work-item',
+					filter: selected.attr('data-filter')
+				});
+			};
+
+			applyProjectFilter();
+			$(window).on('hashchange', applyProjectFilter);
+			worksgrid.imagesLoaded(function() {
+				worksgrid.isotope('layout');
+			});
+		}
 
 		/* ---------------------------------------------- /*
 		 * Blog masonry

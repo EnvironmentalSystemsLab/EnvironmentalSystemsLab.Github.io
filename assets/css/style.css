@@ -1942,6 +1942,43 @@ Sections
 
 }
 
+#research-projects,
+#filters a {
+    scroll-margin-top: 5rem;
+}
+
+#research-projects .filter {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: safe center;
+    column-gap: clamp(0.6rem, 1vw, 1.2rem);
+    font-size: clamp(1.2rem, 1.2vw, 1.4rem);
+    letter-spacing: 0.05em;
+    overflow-x: auto;
+    padding: 2px 2px 6px;
+}
+
+#research-projects .filter > li {
+    flex: none;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+#works-grid .post-thumbnail img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.project-card-description {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 6;
+    overflow: hidden;
+}
+
 .module2-subtitle {
 
     vertical-align: middle;
@@ -2361,6 +2398,19 @@ Team
 }
 
 
+
+.team-headshot {
+    display: block;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 8px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.team-headshot-placeholder {
+    background-color: #e3e3e3;
+}
 
 .team-descr {
 

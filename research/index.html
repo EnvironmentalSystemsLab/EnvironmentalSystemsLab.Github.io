@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
 
-	<meta property="og:url" content="https://es.aap.cornell.edu/" />
+	<meta property="og:url" content="http://localhost:1313/" />
 	<meta property="og:type" content="Website" />
 	<meta property="og:title" content="Timur Dogan, Environmental Systems Lab, Cornell AAP" />
 	<meta property="og:description" content="We investigate the intersections of
@@ -14,7 +14,7 @@
     energy modeling, passive climate control strategies
     and performance driven design workflows in both
     urban and architectural scales." />
-	<meta property="og:image" content="https://es.aap.cornell.edu/img/websiteSummary.png" />
+	<meta property="og:image" content="http://localhost:1313/img/websiteSummary.png" />
 
 	<meta charset="UTF-8">
 	<meta content="width=device-width, initial-scale=1.0" name="viewport">
@@ -30,14 +30,14 @@
 	<title>Environmental Systems Lab</title>
 
 	
-	<link href="https://es.aap.cornell.edu/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-	<link href="https://es.aap.cornell.edu/assets/css/simpletextrotator.css" rel="stylesheet">
-	<link href="https://es.aap.cornell.edu/assets/css/font-awesome.min.css" rel="stylesheet">
-	<link href="https://es.aap.cornell.edu/assets/css/et-line-font.css" rel="stylesheet">
-	<link href="https://es.aap.cornell.edu/assets/css/magnific-popup.css" rel="stylesheet">
-	<link href="https://es.aap.cornell.edu/assets/css/flexslider.css" rel="stylesheet">
-	<link href="https://es.aap.cornell.edu/assets/css/animate.css" rel="stylesheet">
-	<link href="https://es.aap.cornell.edu/assets/css/style.css" rel="stylesheet">
+	<link href="http://localhost:1313/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+	<link href="http://localhost:1313/assets/css/simpletextrotator.css" rel="stylesheet">
+	<link href="http://localhost:1313/assets/css/font-awesome.min.css" rel="stylesheet">
+	<link href="http://localhost:1313/assets/css/et-line-font.css" rel="stylesheet">
+	<link href="http://localhost:1313/assets/css/magnific-popup.css" rel="stylesheet">
+	<link href="http://localhost:1313/assets/css/flexslider.css" rel="stylesheet">
+	<link href="http://localhost:1313/assets/css/animate.css" rel="stylesheet">
+	<link href="http://localhost:1313/assets/css/style.css" rel="stylesheet">
 </head>
 
 <body>
@@ -52,36 +52,25 @@
 						class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span
 						class="icon-bar"></span> <span class="icon-bar"></span></button>
 
-				<a class="navbar-brand" href="https://es.aap.cornell.edu/index.html"><img
-						src="https://es.aap.cornell.edu/img/Logo_Black.svg" alt="Lab Logo" width="180px"></a>
+				<a class="navbar-brand" href="http://localhost:1313/index.html"><img
+						src="http://localhost:1313/img/Logo_Black.svg" alt="Lab Logo" width="180px"></a>
 			</div>
 			<div class="collapse navbar-collapse" id="custom-collapse">
 				<ul class="nav navbar-nav navbar-right">
+					<li><a href="/research/">Research</a></li>
 					<li>
-
-
 						
-						<a class="section-scroll" href="https://es.aap.cornell.edu/research">Research</a>
+						<a class="section-scroll" href="http://localhost:1313/teaching">Teaching</a>
 						
 					</li>
 					<li>
 						
-						<a class="section-scroll" href="https://es.aap.cornell.edu/teaching">Teaching</a>
+						<a class="section-scroll" href="http://localhost:1313/publications">Publications</a>
 						
 					</li>
 					<li>
 						
-						<a class="section-scroll" href="https://es.aap.cornell.edu/software">Software</a>
-						
-					</li>
-					<li>
-						
-						<a class="section-scroll" href="https://es.aap.cornell.edu/publications">Publications</a>
-						
-					</li>
-					<li>
-						
-						<a class="section-scroll" href="https://es.aap.cornell.edu/team">Team</a>
+						<a class="section-scroll" href="http://localhost:1313/team">Team</a>
 						
 					</li>
 					
@@ -90,6 +79,62 @@
 		</div>
 	</nav>
 	
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+  
+
 
 
 <hr class="divider-w">
@@ -138,425 +183,554 @@
 
 
 
-    
-    <div class="row">
+    <div class="row" id="research-projects">
       <div class="col-sm-12">
-        <ul class="filter font-alt hidden-xs" id="filters">
-          <li>
-            <a class="current wow fadeInUp" data-filter="*" href="#">All</a>
-          </li>
-          <li>
-            <a class="wow fadeInUp" data-filter=".architecture" href="#">Architecture</a>
-          </li>
-          <li>
-            <a class="wow fadeInUp" data-filter=".urbanism" href="#">Urbanism</a>
-          </li>
-          <li>
-            <a class="wow fadeInUp" data-filter=".software" href="#">Software</a>
-          </li>
-          <li>
-            <a class="wow fadeInUp" data-filter=".ml" href="#">ML</a>
-          </li>
+        <h3 class="module2-subtitle">Research Projects</h3>
+        <ul class="filter font-alt" id="filters" aria-label="Project filters">
+          <li><a class="current" data-filter="*" href="#research-projects" aria-current="true">All</a></li>
+          
+            
+            <li><a id="software" data-filter=".tag-software" href="#software">Software</a></li>
+          
+            
+            <li><a id="architecture" data-filter=".tag-architecture" href="#architecture">Architecture</a></li>
+          
+            
+            <li><a id="daylight" data-filter=".tag-daylight" href="#daylight">Daylight</a></li>
+          
+            
+            <li><a id="machine-learning" data-filter=".tag-machine-learning" href="#machine-learning">Machine Learning</a></li>
+          
+            
+            <li><a id="mobility" data-filter=".tag-mobility" href="#mobility">Mobility</a></li>
+          
+            
+            <li><a id="residential" data-filter=".tag-residential" href="#residential">Residential</a></li>
+          
+            
+            <li><a id="teaching" data-filter=".tag-teaching" href="#teaching">Teaching</a></li>
+          
+            
+            <li><a id="urbanism" data-filter=".tag-urbanism" href="#urbanism">Urbanism</a></li>
+          
+            
+            <li><a id="well-being" data-filter=".tag-well-being" href="#well-being">Well-Being</a></li>
+          
+        </ul>
+        <ul id="works-grid" class="works-grid works-grid-gut works-grid-3">
+          
+            <li class="work-item tag-software tag-daylight tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/lumisnap/" aria-label="LumiSnap">
+        <img src="/img/Software/LumiSnap.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/lumisnap/">LumiSnap</a></h4>
+      <div class="post-meta">HDR photography for lighting analysis</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Capture HDR photos and time-lapses on iPhone, then calibrate luminance with spot-meter readings. Use LumiSnap Desktop to map brightness and assess glare.</p>
+    </div>
+    
+      <div class="post-more">
+        <a href="https://lumisnap.io/">Visit LumiSnap</a>
+      </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/koala/" aria-label="KOALA">
+        <img src="/img/Software/Koala.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/koala/">KOALA</a></h4>
+      <div class="post-meta">Building envelope heat transfer and thermal bridging</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Model heat flow through building assemblies and junctions in 2D or Rhino 8. Calculate U-values, assess thermal bridges, and export equivalent constructions to EnergyPlus.</p>
+    </div>
+    
+      <div class="post-more">
+        <a href="https://koalaflx.com/">Visit KOALA</a>
+      </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-machine-learning tag-urbanism tag-mobility">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/choicemodel/" aria-label="Simulating travel patterns in urban design">
+        <img src="/img/Projects/ChoiceModel/logo_choicemodel2.jpg" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/choicemodel/">Simulating travel patterns in urban design</a></h4>
+      <div class="post-meta">Machine Learning Mode-Distance Model</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Simulate how people choose travel modes and trip distances using survey, census, and destination data. Compare how urban design scenarios could shift travel patterns and vehicle mileage.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-urbanism">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/tensor-field-urbano/" aria-label="Tensor Field Networks">
+        <img src="/img/Projects/Tensor/Tensor_Logo.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/tensor-field-urbano/">Tensor Field Networks</a></h4>
+      <div class="post-meta">Urban Form Generator</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Use tensor fields to generate and explore urban street networks in Grasshopper. Connect proposed layouts to simulation tools so design teams can compare masterplans as they work.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-machine-learning tag-urbanism tag-mobility tag-well-being">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/kuda/" aria-label="Urban design attributes and resilience">
+        <img src="/img/Projects/KUDA/logo_kuda.jpg" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/kuda/">Urban design attributes and resilience</a></h4>
+      <div class="post-meta">COVID-19 evidence from New York City</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Examine how density, household crowding, commuting, and access to amenities related to COVID-19 outcomes in New York City. The study traces how those patterns varied across neighborhoods.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-machine-learning tag-urbanism">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/urbano/" aria-label="Urbano.io">
+        <img src="/img/Software/Urbano.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/urbano/">Urbano.io</a></h4>
+      <div class="post-meta">Urban analytics and mobility</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Import OpenStreetMap data into Rhino and model how people reach destinations on foot. Test street layouts, density, and amenities with walkability and accessibility metrics.</p>
+    </div>
+    
+      <div class="post-more">
+        <a href="https://www.urbano.io">Urbano Website</a>
+      </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-machine-learning tag-well-being tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/view-satisfaction-prediction/" aria-label="View Satisfaction Model">
+        <img src="/img/Projects/ViewSatisfaction/ViewSatisfaction_Logo.jpg" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/view-satisfaction-prediction/">View Satisfaction Model</a></h4>
+      <div class="post-meta">Simulating human perception with ML</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Predict how people rate the view from a window using data on view content and geometry. The model gives architects feedback while they can still adjust the design.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-architecture tag-machine-learning">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/viewscore/" aria-label="Viewscore.io">
+        <img src="/img/Software/viewscore2.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/viewscore/">Viewscore.io</a></h4>
+      <div class="post-meta">Window views and visual privacy</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Evaluate window view quality and visual privacy using models informed by human perception studies. Compare views across rooms, layouts, and building designs.</p>
+    </div>
+    
+      <div class="post-more">
+        <a href="https://www.viewscore.io">Visit Viewscore.io</a>
+      </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/covid-19-eddy3d/" aria-label="COVID-19 Eddy3D">
+        <img src="/img/Projects/CovidEddy/CovidEddy_Logo2.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/covid-19-eddy3d/">COVID-19 Eddy3D</a></h4>
+      <div class="post-meta">Passive scalar indoor CFD simulations</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Compare how office layouts, furniture, and ventilation affect airborne exposure. This Eddy3D workflow helps design teams evaluate indoor airflow as they plan workspaces.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-daylight tag-residential">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/rdef/" aria-label="Daylight Score">
+        <img src="/img/Projects/ResDaylightScore/img_RDEF.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/rdef/">Daylight Score</a></h4>
+      <div class="post-meta">Measure Daylight in Homes</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Compare daylight access in homes across seasons and times of day. The Residential Daylight Score considers both available daylight and direct sun in cold and temperate climates.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-machine-learning tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/earlydesigndecisionmaking/" aria-label="Early Design">
+        <img src="/img/Projects/EarlyDesignDecisionMaking/thumbnail.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/earlydesigndecisionmaking/">Early Design</a></h4>
+      <div class="post-meta">Building Energy, Carbon and Cost Simulator</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Compare energy use, embodied carbon, and cost while building form is still flexible. This framework helps design teams evaluate conservation measures and configurations at the start of a project.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-urbanism">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/umi/" aria-label="UMI">
+        <img src="/img/Software/Umi.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/umi/">UMI</a></h4>
+      <div class="post-meta">Urban energy modeling</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Model the environmental performance of neighborhoods and cities in Rhino. UMI brings operational energy, embodied energy, walkability, and daylight potential into a single urban design workflow.</p>
+    </div>
+    
+      <div class="post-more">
+        <a href="http://urbanmodeling.net">UMI at MIT</a>
+      </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/autozoner/" aria-label="Autozoner">
+        <img src="/img/Projects/Autozoner/img_Autozoner00.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/autozoner/">Autozoner</a></h4>
+      <div class="post-meta">Automatic thermal zoning</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Automatically divide building massing into core and perimeter thermal zones for energy simulation. The algorithm works before room layouts are available, when designers are still testing building forms.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-machine-learning tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/eddy/" aria-label="Eddy3D">
+        <img src="/img/Software/Eddy.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/eddy/">Eddy3D</a></h4>
+      <div class="post-meta">OpenFOAM CFD for Architects</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Simulate urban wind, natural ventilation, and outdoor thermal comfort with OpenFOAM in Grasshopper. Generate wind pressure coefficients for airflow models and compare design options early.</p>
+    </div>
+    
+      <div class="post-more">
+        <a href="https://www.eddy3d.com">Eddy3D Website</a>
+      </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-teaching tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/simulation-game/" aria-label="Learning by Playing">
+        <img src="/img/Projects/SimulationGame/img_SimGame00.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/simulation-game/">Learning by Playing</a></h4>
+      <div class="post-meta">Teaching</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Students compete to reduce a building’s simulated energy use within a fixed budget. The exercise teaches how to interpret energy results and weigh design choices under real constraints.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/pixelcounter/" aria-label="Pixelcounter">
+        <img src="/img/Projects/Pixelcounter/img_Pixelcounter.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/pixelcounter/">Pixelcounter</a></h4>
+      <div class="post-meta">Fast Solar Shading Calculations</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Use graphics hardware to speed up solar shading calculations for complex geometry. The pixel-counting method handles transparent surfaces and is available in EnergyPlus.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-teaching">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/hdr-photography/" aria-label="HDR Photography">
+        <img src="/img/Projects/HDR/img_HDR02.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/hdr-photography/">HDR Photography</a></h4>
+      <div class="post-meta">Teaching</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Students use HDR photography and direct measurements to study daylight in physical architectural models. The exercise connects material, geometry, and light to the atmosphere of a space.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/automatedcampusmodel/" aria-label="Campus building energy modeling">
+        <img src="/img/Projects/projAutoCampusEnergyModel/Campus_small.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/automatedcampusmodel/">Campus building energy modeling</a></h4>
+      <div class="post-meta">Using the Cornell campus as a living lab</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Build and calibrate campus energy models using drone imagery, metered energy use, and building surveys. Test retrofit options and projected climate scenarios across Cornell’s campus.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/shoeboxer/" aria-label="Rapid UBEM generation">
+        <img src="/img/Projects/Shoeboxer/img_Shoeboxer01.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/shoeboxer/">Rapid UBEM generation</a></h4>
+      <div class="post-meta">Software</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Convert complex building shapes into simplified multi-zone energy models. Shoeboxer makes it faster to estimate heating, cooling, and electricity demand for individual buildings or entire neighborhoods.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-urbanism">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/daylight-density/" aria-label="Daylight Density">
+        <img src="/img/Projects/DaylitDensity/img_DaylitDensity01.webp" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/daylight-density/">Daylight Density</a></h4>
+      <div class="post-meta">Urbanism</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Use annual daylight simulations to study how building massing and urban density affect daylight access. The New York City case study tests what this means for zoning.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/urban-daylight/" aria-label="Urban Daylight Simulation">
+        <img src="/img/Software/Ud.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/urban-daylight/">Urban Daylight Simulation</a></h4>
+      <div class="post-meta">Urban daylight modeling</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Estimate how surrounding buildings affect interior daylight. The two-step method uses façade solar exposure to predict indoor illuminance and provide quick design feedback in Rhino.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-software">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/archsim/" aria-label="Archsim">
+        <img src="/img/Software/Archsim.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/archsim/">Archsim</a></h4>
+      <div class="post-meta">Energy modeling for Rhino and Grasshopper</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Run multi-zone EnergyPlus simulations in Rhino and Grasshopper. Compare how building shape, glazing, shading, and natural ventilation affect energy use during early design.</p>
+    </div>
+    
+      <div class="post-more">
+        <a href="https://www.food4rhino.com/en/app/archsim-energy-modeling-gh">Archsim on Food4Rhino</a>
+      </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-urbanism tag-software">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/energy-atlas/" aria-label="EnergyAtlas">
+        <img src="/img/Software/EnergyAtlas.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/energy-atlas/">EnergyAtlas</a></h4>
+      <div class="post-meta">Urban building energy modeling</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Build digital models of entire building stocks from geospatial, property, and utility data. Compare energy use, retrofits, and electrification across neighborhoods, cities, and counties.</p>
+    </div>
+    
+      <div class="post-more">
+        <a href="http://energyatlas.io">Visit EnergyAtlas</a>
+      </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/erciyes/" aria-label="Erciyes Lab Building">
+        <img src="/img/Projects/img_Erciyes01.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/erciyes/">Erciyes Lab Building</a></h4>
+      <div class="post-meta">SIMULATION-INFORMED DESIGN</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Follow the design of a laboratory building in Turkey, where parametric energy simulations informed decisions about building form and environmental performance throughout the design process.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
+            <li class="work-item tag-architecture">
+  <article class="post mb-20">
+    <div class="post-thumbnail">
+      <a href="/research/campusmodel/" aria-label="Campus Energy Model">
+        <img src="/img/Projects/img_CEM.png" alt="">
+      </a>
+    </div>
+    <div class="post-header font-alt">
+      <h4 class="post-title"><a href="/research/campusmodel/">Campus Energy Model</a></h4>
+      <div class="post-meta">Architecture</div>
+    </div>
+    <div class="post-entry">
+      <p class="project-card-description">Turn campus GIS data into multi-zone energy models. The workflow helps institutions compare retrofit strategies and assess how changes would affect campus-wide energy demand.</p>
+    </div>
+    
+  </article>
+</li>
+
+          
         </ul>
       </div>
-    </div> 
-
-    
-    <div class="row">
-      <div class="col-sm-12">
-      <ul id="works-grid" class="works-grid works-grid-gut works-grid-3">
-        
-
-        
-        
-        
-        
-        
-        <li class="work-item ml urbanism mobility">
-          <div class="post mb-20 ml urbanism mobility">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/choicemodel/"><img src="https://es.aap.cornell.edu//img/Projects/ChoiceModel/logo_choicemodel2.jpg" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/choicemodel/">Simulating travel patterns in urban design</a></h2>
-              <div class="post-meta"> Machine Learning Mode-Distance Model </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software urbanism">
-          <div class="post mb-20 software urbanism">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/tensor-field-urbano/"><img src="https://es.aap.cornell.edu//img/Projects/Tensor/Tensor_Logo.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/tensor-field-urbano/">Tensor Field Networks</a></h2>
-              <div class="post-meta"> Urban Form Generator </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item ml urbanism mobility well-being">
-          <div class="post mb-20 ml urbanism mobility well-being">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/kuda/"><img src="https://es.aap.cornell.edu//img/Projects/KUDA/logo_kuda.jpg" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/kuda/">Urban design attributes and resilience</a></h2>
-              <div class="post-meta"> COVID-19 evidence from New York City </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software ml urbanism">
-          <div class="post mb-20 software ml urbanism">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/urbano/"><img src="https://es.aap.cornell.edu//img/Projects/Urbano/combo.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/urbano/">Urbano</a></h2>
-              <div class="post-meta"> Urban data analysis and mobility simulations </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software ml well-being architecture">
-          <div class="post mb-20 software ml well-being architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/view-satisfaction-prediction/"><img src="https://es.aap.cornell.edu//img/Projects/ViewSatisfaction/ViewSatisfaction_Logo.jpg" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/view-satisfaction-prediction/">View Satisfaction Model</a></h2>
-              <div class="post-meta"> Simulating human perception with ML </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software architecture">
-          <div class="post mb-20 software architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/covid-19-eddy3d/"><img src="https://es.aap.cornell.edu//img/Projects/CovidEddy/CovidEddy_Logo2.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/covid-19-eddy3d/">COVID-19 Eddy3D</a></h2>
-              <div class="post-meta"> Passive scalar indoor CFD simulations </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software daylight residential">
-          <div class="post mb-20 software daylight residential">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/rdef/"><img src="https://es.aap.cornell.edu//img/Projects/ResDaylightScore/img_RDEF.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/rdef/">Daylight Score</a></h2>
-              <div class="post-meta"> Measure Daylight in Homes </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software ml architecture">
-          <div class="post mb-20 software ml architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/earlydesigndecisionmaking/"><img src="https://es.aap.cornell.edu//img/Projects/EarlyDesignDecisionMaking/thumbnail.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/earlydesigndecisionmaking/">Early Design</a></h2>
-              <div class="post-meta"> Building Energy, Carbon and Cost Simulator </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software urbanism">
-          <div class="post mb-20 software urbanism">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/umi/"><img src="https://es.aap.cornell.edu//img/Projects/img_Umi01.png" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/umi/">Urban Modeling Interface</a></h2>
-              <div class="post-meta"> Software </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software architecture">
-          <div class="post mb-20 software architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/autozoner/"><img src="https://es.aap.cornell.edu//img/Projects/Autozoner/img_Autozoner00.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/autozoner/">Automatic Thermal Imaging</a></h2>
-              <div class="post-meta"> Software </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software ml architecture">
-          <div class="post mb-20 software ml architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/eddy/"><img src="https://es.aap.cornell.edu//img/Projects/projEddy/Eddy_Logo.png" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/eddy/">Eddy</a></h2>
-              <div class="post-meta"> OpenFOAM CFD for Grasshopper </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item teaching architecture">
-          <div class="post mb-20 teaching architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/simulation-game/"><img src="https://es.aap.cornell.edu//img/Projects/SimulationGame/img_SimGame00.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/simulation-game/">Learning by Playing</a></h2>
-              <div class="post-meta"> Teaching </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software architecture">
-          <div class="post mb-20 software architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/pixelcounter/"><img src="https://es.aap.cornell.edu//img/Projects/Pixelcounter/img_Pixelcounter.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/pixelcounter/">Pixelcounter</a></h2>
-              <div class="post-meta"> Fast Solar Shading Calculations </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item teaching">
-          <div class="post mb-20 teaching">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/hdr-photography/"><img src="https://es.aap.cornell.edu//img/Projects/HDR/img_HDR02.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/hdr-photography/">HDR Photography</a></h2>
-              <div class="post-meta"> Teaching </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software architecture">
-          <div class="post mb-20 software architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/automatedcampusmodel/"><img src="https://es.aap.cornell.edu//img/Projects/projAutoCampusEnergyModel/Campus_small.png" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/automatedcampusmodel/">Campus building energy modeling</a></h2>
-              <div class="post-meta"> Using the Cornell campus as a living lab </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software architecture">
-          <div class="post mb-20 software architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/shoeboxer/"><img src="https://es.aap.cornell.edu//img/Projects/Shoeboxer/img_Shoeboxer01.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/shoeboxer/">Rapid UBEM generation</a></h2>
-              <div class="post-meta"> Software </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item urbanism">
-          <div class="post mb-20 urbanism">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/daylight-density/"><img src="https://es.aap.cornell.edu//img/Projects/DaylitDensity/img_DaylitDensity01.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/daylight-density/">Daylight Density</a></h2>
-              <div class="post-meta"> Urbanism </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software">
-          <div class="post mb-20 software">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/urban-daylight/"><img src="https://es.aap.cornell.edu//img/Projects/UD/img_UD01.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/urban-daylight/">Urban Daylight Simulation</a></h2>
-              <div class="post-meta"> Software </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item software">
-          <div class="post mb-20 software">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/archsim/"><img src="https://es.aap.cornell.edu//img/Projects/Archsim/img_Archsim01.webp" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/archsim/">Archsim</a></h2>
-              <div class="post-meta"> Software </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item urbanism">
-          <div class="post mb-20 urbanism">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/energy-atlas/"><img src="https://es.aap.cornell.edu//img/Projects/img_EnergyAtlas01.png" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/energy-atlas/">Urban Energy Modeling</a></h2>
-              <div class="post-meta"> Urbanism </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item architecture">
-          <div class="post mb-20 architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/erciyes/"><img src="https://es.aap.cornell.edu//img/Projects/img_Erciyes01.png" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/erciyes/">Erciyes Lab Building</a></h2>
-              <div class="post-meta"> SIMULATION-INFORMED DESIGN </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-        
-        <li class="work-item architecture">
-          <div class="post mb-20 architecture">
-            <div class="post-thumbnail">
-              <a href="https://es.aap.cornell.edu/research/campusmodel/"><img src="https://es.aap.cornell.edu//img/Projects/img_CEM.png" alt=""></a>
-            </div>
-            <div class="post-header font-alt">
-              <h2 class="post-title"><a href="https://es.aap.cornell.edu/research/campusmodel/">Campus Energy Model</a></h2>
-              <div class="post-meta"> Architecture </div>
-            </div>
-            
-          </div>
-        </li>
-        
-        
-        
-        
-      </ul>
     </div>
-    </div>
-    
-
-
   </div>
 </section>
-
-
-
-
 
 
 <section class="module-small bg-dark">
@@ -600,7 +774,7 @@
                 <div class="row">
                     <div class="col-sm-8">
                         <p class="copyright font-alt">© 2015-<span id="year"></span>
-                          <a href="https://es.aap.cornell.edu/">Environmental Systems Lab, Timur Dogan</a>, All Rights Reserved.</p>
+                          <a href="http://localhost:1313/">Environmental Systems Lab, Timur Dogan</a>, All Rights Reserved.</p>
                     </div>
                     <div class="col-sm-4">
                         <div class="footer-social-links">
@@ -645,35 +819,35 @@
 
     
     <script>document.getElementById("year").innerHTML = new Date().getFullYear();</script>
-    <script src="https://es.aap.cornell.edu/assets/js/jquery-2.1.3.min.js">
+    <script src="http://localhost:1313/assets/js/jquery-2.1.3.min.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/bootstrap/js/bootstrap.min.js">
+    <script src="http://localhost:1313/assets/bootstrap/js/bootstrap.min.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/jquery.mb.YTPlayer.min.js">
+    <script src="http://localhost:1313/assets/js/jquery.mb.YTPlayer.min.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/appear.js">
+    <script src="http://localhost:1313/assets/js/appear.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/jquery.simple-text-rotator.min.js">
+    <script src="http://localhost:1313/assets/js/jquery.simple-text-rotator.min.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/jqBootstrapValidation.js">
+    <script src="http://localhost:1313/assets/js/jqBootstrapValidation.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/isotope.pkgd.min.js">
+    <script src="http://localhost:1313/assets/js/isotope.pkgd.min.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/imagesloaded.pkgd.js">
+    <script src="http://localhost:1313/assets/js/imagesloaded.pkgd.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/jquery.flexslider-min.js">
+    <script src="http://localhost:1313/assets/js/jquery.flexslider-min.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/jquery.magnific-popup.min.js">
+    <script src="http://localhost:1313/assets/js/jquery.magnific-popup.min.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/jquery.fitvids.js">
+    <script src="http://localhost:1313/assets/js/jquery.fitvids.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/smoothscroll.js">
+    <script src="http://localhost:1313/assets/js/smoothscroll.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/wow.min.js">
+    <script src="http://localhost:1313/assets/js/wow.min.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/contact.js">
+    <script src="http://localhost:1313/assets/js/contact.js">
     </script>
-    <script src="https://es.aap.cornell.edu/assets/js/custom.js">
+    <script src="http://localhost:1313/assets/js/custom.js">
     </script>
 
     
